@@ -9,7 +9,14 @@ $finder = Symfony\Component\Finder\Finder::create()
     ->ignoreDotFiles(true)
     ->ignoreVCS(true);
 
-return (new PhpCsFixer\Config())
+$config = new PhpCsFixer\Config();
+
+// Allows running on PHP versions newer than PHP CS Fixer officially supports.
+if (method_exists($config, 'setUnsupportedPhpVersionAllowed')) {
+    $config->setUnsupportedPhpVersionAllowed(true);
+}
+
+return $config
     ->setRules([
         '@PSR12' => true,
         'array_syntax' => ['syntax' => 'short'],

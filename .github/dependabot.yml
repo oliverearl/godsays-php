@@ -17,3 +17,7 @@ updates:
       interval: "weekly"
     labels:
       - "dependencies"
+    ignore:
+      # Newer PHPUnit majors drop support for PHP 7.4.
+      - dependency-name: "phpunit/phpunit"
+        update-types: ["version-update:semver-major"]
