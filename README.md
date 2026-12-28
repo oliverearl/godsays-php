@@ -5,7 +5,7 @@
 [![Total Downloads](https://img.shields.io/packagist/dt/oliverearl/godsays-php.svg?style=flat-square)](https://packagist.org/packages/oliverearl/godsays-php)
 
 GodSays-PHP is a PHP library inspired by TempleOS’s “god says"  program, originally created in HolyC by software 
-developer Terry A. Davis. It needs PHP 7.4 or above.
+developer Terry A. Davis. It needs PHP 7.4 or above, and is tested up to PHP 8.6.
 
 Please note that I can't be held accountable for the output of the program, nor the words originally chosen by Terry.
 
@@ -26,7 +26,7 @@ I don't know whether this tool is effective at communicating with God. Your mile
 You can install the package via Composer:
 
 ```bash
-composer require tad/godsays-php
+composer require oliverearl/godsays-php
 ```
 
 ## Usage
