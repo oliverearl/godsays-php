@@ -38,7 +38,7 @@ class God
     {
         $sentence = '';
 
-        $keys = array_rand($this->corpus, $words);
+        $keys = (array) array_rand($this->corpus, $words);
 
         for ($i = 0; $i < $words; $i++) {
             $sentence .= str_replace('_', ' ', $this->corpus[$keys[$i]]) . ' ';
